@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>오사카 여행 준비 (1/18–1/21)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Gothic:wght@400;700;800&display=swap">
+<style>
+:root {
+  --cream: #FFF8EE;
+  --blush: #FFE6EA;
+  --paper: #FFFDF9;
+  --ink: #3A2B3B;
+  --soft: #5E4B5A;
+  --coral: #C93545;
+  --pink: #FF8F9C;
+  --sun: #FFD45E;
+  --sky: #A8DDF2;
+  --mint: #BFE9CF;
+}
+
+section {
+  padding: 128px;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Nanum Gothic', Arial, sans-serif;
+  font-size: 28px;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+}
+section.alt { background: var(--blush); }
+section.statement { background: var(--coral); color: var(--cream); justify-content: center; }
+
+h1, h2, h3 {
+  font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.15;
+}
+
+.eyebrow {
+  font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif;
+  font-size: 32px;
+  color: var(--coral);
+  margin: 0 0 12px;
+  letter-spacing: 1px;
+}
+.title { font-size: 80px; margin: 0 0 48px; }
+
+/* cover */
+.cover { justify-content: center; }
+.blob { position: absolute; }
+.b1 { width: 560px; height: 560px; left: 1480px; top: -160px; }
+.b2 { width: 380px; height: 380px; left: 1300px; top: 820px; }
+.b3 { width: 180px; height: 180px; left: 1620px; top: 520px; }
+.cover-emo { position: absolute; left: 1500px; top: 110px; width: 260px; font-size: 200px; line-height: 1; margin: 0; }
+.hero { font-size: 150px; margin: 0 0 24px; }
+.sub { font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif; font-size: 44px; color: var(--coral); margin: 0; }
+.stickers { display: flex; gap: 24px; margin-top: 64px; }
+.sticker {
+  font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif;
+  font-size: 32px;
+  margin: 0;
+  padding: 12px 32px;
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+/* cards */
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.split { display: grid; grid-template-columns: 6fr 7fr; gap: 56px; }
+.card {
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  border-radius: 36px;
+  padding: 32px 40px;
+  box-shadow: 10px 10px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.card.sun { background: var(--sun); }
+.card.sky { background: var(--sky); }
+.card.mint { background: var(--mint); }
+.card.pink { background: var(--blush); }
+.emo { font-size: 64px; line-height: 1; margin: 0 0 8px; }
+.card-title { font-size: 44px; margin: 0 0 4px; }
+.label { font-size: 26px; font-weight: 700; color: var(--soft); margin: 0; }
+.value { font-size: 36px; font-weight: 800; margin: 0 0 12px; line-height: 1.3; }
+.big { font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif; font-size: 80px; margin: 0; line-height: 1.1; }
+.txt { font-size: 28px; margin: 0; }
+.small { font-size: 24px; margin: 0; color: var(--soft); }
+.bul { margin: 0; padding-left: 36px; font-size: 28px; }
+.bul li { margin: 6px 0; }
+
+.badge {
+  align-self: flex-start;
+  font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif;
+  font-size: 28px;
+  margin: 0 0 8px;
+  padding: 4px 22px;
+  background: var(--ink);
+  color: var(--sun);
+  border-radius: 999px;
+}
+
+.tip {
+  margin: 48px 0 0;
+  font-size: 28px;
+  font-weight: 700;
+  padding: 20px 36px;
+  background: var(--sun);
+  border: 4px solid var(--ink);
+  border-radius: 28px;
+  align-self: flex-start;
+}
+
+/* timeline steps */
+.steps { display: flex; gap: 24px; }
+.step {
+  flex: 1;
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  border-radius: 28px;
+  padding: 28px 28px 32px;
+  box-shadow: 8px 8px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.num {
+  width: 60px;
+  height: 60px;
+  margin: 0;
+  border-radius: 50%;
+  background: var(--coral);
+  color: var(--cream);
+  font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif;
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.step-title { font-size: 34px; margin: 0; }
+.step-txt { font-size: 24px; margin: 0; color: var(--soft); line-height: 1.45; }
+
+/* vertical route */
+.route { display: flex; flex-direction: column; gap: 20px; }
+.row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  border-radius: 28px;
+  padding: 20px 32px;
+}
+.row-body { display: flex; flex-direction: column; gap: 2px; }
+.row-title { font-size: 34px; margin: 0; }
+
+/* table */
+.tbl { width: 100%; border-collapse: collapse; font-size: 26px; background: var(--paper); border: 4px solid var(--ink); }
+.tbl th { background: var(--ink); color: var(--cream); font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif; font-weight: 400; font-size: 28px; text-align: left; padding: 14px 28px; }
+.tbl td { padding: 10px 28px; border-bottom: 2px solid #E3D2D5; }
+.tbl tr.total td { background: var(--sun); font-weight: 800; border-bottom: none; }
+
+/* closing */
+.end-title { font-size: 140px; margin: 0 0 32px; color: var(--cream); }
+.end-sub { font-family: 'Jua', 'Nanum Gothic', Arial, sans-serif; font-size: 48px; margin: 0; color: var(--cream); }
+
+/* motion */
+@keyframes pop { from { opacity: 0; transform: translateY(28px) scale(0.96); } }
+.anim > * { animation: pop 0.5s ease-out both; }
+.anim > :nth-child(2) { animation-delay: 0.08s; }
+.anim > :nth-child(3) { animation-delay: 0.16s; }
+.anim > :nth-child(4) { animation-delay: 0.24s; }
+.anim > :nth-child(5) { animation-delay: 0.32s; }
+.anim > :nth-child(6) { animation-delay: 0.4s; }
+.sticker { animation: pop 0.5s ease-out both; }
+.stickers > :nth-child(2) { animation-delay: 0.1s; }
+.stickers > :nth-child(3) { animation-delay: 0.2s; }
+.stickers > :nth-child(4) { animation-delay: 0.3s; }
+
+/* ---- player ---- */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #2A1F2A; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; }
+#stage > section { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; display: none; }
+#stage > section.active { display: flex; }
+#stage aside { display: none; }
+x-shape { display: block; }
+x-shape[kind="ellipse"] { border-radius: 50%; }
+#hud { position: fixed; right: 20px; bottom: 16px; display: flex; gap: 8px; align-items: center; font-family: 'Jua', sans-serif; font-size: 18px; color: #FFF8EE; z-index: 10; }
+#hud button { font-family: inherit; font-size: 18px; background: #3A2B3B; color: #FFF8EE; border: 2px solid #FFF8EE; border-radius: 999px; padding: 4px 14px; cursor: pointer; opacity: .75; }
+#hud button:hover { opacity: 1; }
+#notes { position: fixed; left: 20px; right: 220px; bottom: 16px; background: rgba(58,43,59,.92); color: #FFF8EE; font-family: 'Nanum Gothic', sans-serif; font-size: 18px; line-height: 1.5; padding: 12px 18px; border-radius: 14px; display: none; z-index: 10; }
+body.show-notes #notes { display: block; }
+</style>
+</head>
+<body>
+<div id="stage">
+<section id="cover" class="cover">
+<x-shape kind="ellipse" class="blob b1" style="background:#FFD45E"></x-shape>
+<x-shape kind="ellipse" class="blob b2" style="background:#A8DDF2"></x-shape>
+<x-shape kind="ellipse" class="blob b3" style="background:#FF8F9C"></x-shape>
+<p class="cover-emo">🏯</p>
+<p class="eyebrow">OSAKA TRIP 2027 ✈️</p>
+<h1 class="hero">오사카 여행 준비</h1>
+<p class="sub">1월 18일(월) – 21일(목) · 3박 4일</p>
+<div class="stickers">
+<p class="sticker">🛍️ 쇼핑</p>
+<p class="sticker">🎢 USJ</p>
+<p class="sticker">🏯 주유패스</p>
+<p class="sticker">🐙 먹방</p>
+</div>
+<aside>오사카 3박 4일 여행 준비 발표입니다. 쇼핑, 유니버설 스튜디오, 주유패스, 먹거리까지 차례대로 정리했어요.</aside>
+</section>
+<section id="overview">
+<p class="eyebrow">TRIP OVERVIEW</p>
+<h2 class="title">여행 한눈에 보기 👀</h2>
+<div class="grid3 anim">
+<div class="card sun"><p class="emo">📅</p><p class="label">일정</p><p class="value">1/18(월) – 1/21(목)<br>3박 4일</p></div>
+<div class="card"><p class="emo">🏨</p><p class="label">숙소</p><p class="value">소테츠 난바</p></div>
+<div class="card sky"><p class="emo">✈️</p><p class="label">항공</p><p class="value">[항공사 · 편명]</p></div>
+<div class="card"><p class="emo">👥</p><p class="label">인원</p><p class="value">[__명]</p></div>
+<div class="card mint"><p class="emo">💰</p><p class="label">예산</p><p class="value">1인 [₩______]</p></div>
+<div class="card"><p class="emo">🧣</p><p class="label">1월 날씨</p><p class="value">약 2~9℃, 쌀쌀해요</p></div>
+</div>
+<aside>여행 기본 정보입니다. 대괄호로 된 항공, 인원, 예산은 확정되면 채워 넣을게요. 1월 오사카는 서울보다는 덜 춥지만 꽤 쌀쌀해요.</aside>
+</section>
+<section id="flight-hotel" class="alt">
+<p class="eyebrow">FLIGHT &amp; HOTEL</p>
+<h2 class="title">항공권 &amp; 숙소 🛏️</h2>
+<div class="cols2 anim">
+<div class="card">
+<p class="emo">✈️</p>
+<h3 class="card-title">항공권</h3>
+<p class="label">가는 편 · 1/18(월)</p>
+<p class="value">[인천 __:__ → 간사이 __:__]</p>
+<p class="label">오는 편 · 1/21(목)</p>
+<p class="value">[간사이 __:__ → 인천 __:__]</p>
+<p class="label">위탁 수하물</p>
+<p class="value">[__kg] · 쇼핑 짐까지 생각하기!</p>
+</div>
+<div class="card sun">
+<p class="emo">🏨</p>
+<h3 class="card-title">소테츠 난바</h3>
+<p class="label">위치</p>
+<p class="value">난바역 근처 · 도톤보리, 신사이바시까지 걸어서 이동</p>
+<p class="label">공항 가기</p>
+<p class="value">난카이 난바역에서 공항까지 한 번에</p>
+<p class="label">체크인 / 체크아웃</p>
+<p class="value">[__:__] / [__:__]</p>
+</div>
+</div>
+<aside>숙소가 난바라서 첫날 쇼핑, 도톤보리 먹방, 마지막 날 공항 이동까지 모두 편해요.</aside>
+</section>
+<section id="transport">
+<p class="eyebrow">GETTING AROUND</p>
+<h2 class="title">교통 꿀팁 🚃</h2>
+<div class="grid3 anim">
+<div class="card sky">
+<p class="emo">🚄</p>
+<h3 class="card-title">공항 ↔ 난바</h3>
+<p class="txt">난카이선 하나로 끝!</p>
+<p class="txt"><b>라피트</b>(특급, 지정석) 약 35~40분</p>
+<p class="txt"><b>공항급행</b> 약 45분</p>
+</div>
+<div class="card">
+<p class="emo">🎢</p>
+<h3 class="card-title">난바 → USJ</h3>
+<p class="txt">한신 난바선으로 <b>니시쿠조</b>까지</p>
+<p class="txt">JR 유메사키선 환승 → <b>유니버설시티역</b></p>
+<p class="txt">약 30분</p>
+</div>
+<div class="card mint">
+<p class="emo">🎫</p>
+<h3 class="card-title">시내 이동</h3>
+<p class="txt"><b>ICOCA</b> 교통카드 충전해서 터치</p>
+<p class="txt">3일차는 <b>주유패스</b>로 지하철·버스 무제한</p>
+</div>
+</div>
+<p class="tip">💡 주유패스는 JR과 공항 가는 열차에서는 못 써요</p>
+<aside>공항에서 숙소까지는 난카이선을 타면 환승 없이 난바에 도착해요. 소요 시간은 열차마다 조금씩 달라요.</aside>
+</section>
+<section id="itinerary" class="alt">
+<p class="eyebrow">ITINERARY</p>
+<h2 class="title">3박 4일 일정표 🗓️</h2>
+<div class="grid4 anim">
+<div class="card sun">
+<p class="badge">DAY 1</p>
+<p class="label">1/18 (월)</p>
+<p class="emo">🛍️</p>
+<h3 class="card-title">쇼핑 데이</h3>
+<ul class="bul"><li>도착 · 체크인</li><li>신사이바시</li><li>도톤보리</li></ul>
+</div>
+<div class="card sky">
+<p class="badge">DAY 2</p>
+<p class="label">1/19 (화)</p>
+<p class="emo">🎢</p>
+<h3 class="card-title">USJ</h3>
+<ul class="bul"><li>오픈런</li><li>닌텐도 월드</li><li>해리 포터</li></ul>
+</div>
+<div class="card mint">
+<p class="badge">DAY 3</p>
+<p class="label">1/20 (수)</p>
+<p class="emo">🏯</p>
+<h3 class="card-title">주유패스</h3>
+<ul class="bul"><li>오사카성</li><li>신세카이</li><li>우메다</li><li>리버크루즈</li></ul>
+</div>
+<div class="card">
+<p class="badge">DAY 4</p>
+<p class="label">1/21 (목)</p>
+<p class="emo">✈️</p>
+<h3 class="card-title">귀국</h3>
+<ul class="bul"><li>막판 쇼핑</li><li>면세 세관 확인</li><li>출국</li></ul>
+</div>
+</div>
+<aside>전체 일정을 하루 단위로 정리했어요. 여행 기간이 전부 평일이라 USJ도 주말보다는 덜 붐빌 거예요. 다음 장부터 하루씩 자세히 볼게요.</aside>
+</section>
+<section id="day1">
+<p class="eyebrow">DAY 1 · 1/18 (월)</p>
+<h2 class="title">도착하자마자 쇼핑 출발! 🛍️</h2>
+<div class="steps anim">
+<div class="step"><p class="num">1</p><h3 class="step-title">✈️ 간사이공항</h3><p class="step-txt">[도착 __:__]<br>입국심사 후 난카이선 타고 난바로</p></div>
+<div class="step"><p class="num">2</p><h3 class="step-title">🏨 소테츠 난바</h3><p class="step-txt">체크인<br>(이르면 짐만 맡기기)</p></div>
+<div class="step"><p class="num">3</p><h3 class="step-title">🛍️ 신사이바시</h3><p class="step-txt">지붕 덮인 긴 쇼핑 거리<br>드럭스토어·브랜드 매장</p></div>
+<div class="step"><p class="num">4</p><h3 class="step-title">🦀 도톤보리</h3><p class="step-txt">글리코 간판 인증샷<br>돈키호테 쇼핑</p></div>
+<div class="step"><p class="num">5</p><h3 class="step-title">🐙 저녁</h3><p class="step-txt">타코야키, 쿠시카츠로 먹방 시작!</p></div>
+</div>
+<p class="tip">💡 숙소에서 신사이바시·도톤보리까지 모두 걸어서 갈 수 있어요</p>
+<aside>첫날은 이동 피로가 있으니 숙소 근처에서 쇼핑하고 먹는 일정으로 가볍게 잡았어요.</aside>
+</section>
+<section id="shopping" class="alt">
+<p class="eyebrow">SHOPPING</p>
+<h2 class="title">어디서 뭘 살까? 🛒</h2>
+<div class="split">
+<div class="route anim">
+<div class="row"><div class="row-body"><h3 class="row-title">신사이바시스지</h3><p class="small">드럭스토어·브랜드 매장이 쭉</p></div></div>
+<div class="row"><div class="row-body"><h3 class="row-title">도톤보리 돈키호테</h3><p class="small">밤늦게까지 영업, 없는 게 없음</p></div></div>
+<div class="row"><div class="row-body"><h3 class="row-title">난바 파크스 · 난바 시티</h3><p class="small">숙소 근처 쇼핑몰</p></div></div>
+<div class="row"><div class="row-body"><h3 class="row-title">우메다 백화점</h3><p class="small">3일차 공중정원 가는 길에 들르기</p></div></div>
+</div>
+<div class="route anim">
+<div class="card sun"><h3 class="card-title">💊 드럭스토어</h3><p class="txt">휴족시간, 동전파스, 아이봉</p></div>
+<div class="card sky"><h3 class="card-title">🍫 간식</h3><p class="txt">지역 한정 킷캣, 곤약젤리, 과자 한가득</p></div>
+<div class="card mint"><h3 class="card-title">🎁 기념품</h3><p class="txt">오사카 한정 과자, USJ 굿즈(Day 2에!)</p></div>
+</div>
+</div>
+<aside>왼쪽은 쇼핑 장소, 오른쪽은 많이 사는 아이템이에요. 사고 싶은 게 있으면 미리 리스트를 공유해 주세요.</aside>
+</section>
+<section id="taxfree">
+<p class="eyebrow">TAX-FREE · 2026년 11월부터 바뀐 규칙</p>
+<h2 class="title">면세는 이제 ‘나중에 환급’ 💴</h2>
+<div class="steps anim">
+<div class="step"><p class="num">1</p><h3 class="step-title">🛒 매장에서 결제</h3><p class="step-txt">세금 포함 가격으로 결제하고 여권 제시<br>같은 매장·같은 날 세전 5,000엔 이상</p></div>
+<div class="step"><p class="num">2</p><h3 class="step-title">🛃 공항 세관 확인</h3><p class="step-txt">출국할 때 세관에서 면세품 실물 확인<br>짐 부치기 전에 꼭!</p></div>
+<div class="step"><p class="num">3</p><h3 class="step-title">💸 소비세 환급</h3><p class="step-txt">반출이 확인되면 소비세만큼 돌려받아요<br>환급 방법은 결제할 때 매장에서 확인</p></div>
+</div>
+<p class="tip">⏰ 세관 확인 시간이 있으니 출국일엔 공항에 넉넉히 도착하기</p>
+<aside>2026년 11월부터 일본 면세 방식이 바뀌었어요. 예전처럼 계산대에서 바로 빼주는 게 아니라, 일단 세금까지 내고 출국할 때 공항 세관에서 확인받은 뒤 환급받는 방식이에요. 면세품은 위탁 수하물에 넣기 전에 보여줘야 해요.</aside>
+</section>
+<section id="day2" class="alt">
+<p class="eyebrow">DAY 2 · 1/19 (화)</p>
+<h2 class="title">유니버설 스튜디오 재팬 하루 코스 🎢</h2>
+<div class="steps anim">
+<div class="step"><p class="num">1</p><h3 class="step-title">🚃 이동</h3><p class="step-txt">난바 → 니시쿠조(한신)<br>→ 유니버설시티역(JR)<br>약 30분</p></div>
+<div class="step"><p class="num">2</p><h3 class="step-title">⏰ 오픈런</h3><p class="step-txt">개장 [__:__]<br>30~60분 전 도착 목표</p></div>
+<div class="step"><p class="num">3</p><h3 class="step-title">🍄 닌텐도 월드</h3><p class="step-txt">입장하자마자 앱으로 정리권 신청</p></div>
+<div class="step"><p class="num">4</p><h3 class="step-title">🧙 해리 포터</h3><p class="step-txt">호그와트 성 구경하고 버터비어 한 잔</p></div>
+<div class="step"><p class="num">5</p><h3 class="step-title">🌃 밤까지</h3><p class="step-txt">미니언 파크, 나이트 퍼레이드 (운영일 확인)</p></div>
+</div>
+<p class="tip">🎉 1월엔 USJ 25주년 이벤트 진행 중 (~2027.3.30)</p>
+<aside>평일이라 주말보다는 덜 붐비겠지만, 닌텐도 월드는 입장 정리권이 필요한 날이 많아서 개장 직후에 바로 앱으로 신청하는 게 중요해요.</aside>
+</section>
+<section id="usj-tips">
+<p class="eyebrow">USJ CHECK</p>
+<h2 class="title">USJ 티켓 &amp; 앱 준비 🎫</h2>
+<div class="grid3 anim">
+<div class="card sun">
+<p class="emo">🎟️</p>
+<h3 class="card-title">스튜디오 패스</h3>
+<p class="txt">방문 날짜를 정해서 미리 예매</p>
+<p class="txt">가격은 날짜마다 달라요</p>
+<p class="value">1인 [¥_____]</p>
+</div>
+<div class="card sky">
+<p class="emo">⚡</p>
+<h3 class="card-title">익스프레스 패스</h3>
+<p class="txt">(선택) 인기 어트랙션 줄 단축</p>
+<p class="txt">닌텐도 월드 입장 시간이 보장되는 상품도 있어요</p>
+</div>
+<div class="card mint">
+<p class="emo">📱</p>
+<h3 class="card-title">USJ 공식 앱</h3>
+<p class="txt">닌텐도 월드 정리권 신청, 대기 시간 확인</p>
+<p class="txt">출발 전에 설치하고 로그인!</p>
+</div>
+</div>
+<p class="tip">💡 정리권은 그날 상황에 따라 일찍 마감될 수 있어요</p>
+<aside>스튜디오 패스는 날짜 지정 예매라서 1월 19일로 사야 해요. 가격은 공식 사이트에서 날짜를 골라야 확인할 수 있어요. 익스프레스 패스는 비싸지만 시간을 크게 아껴줘요.</aside>
+</section>
+<section id="day3" class="alt">
+<p class="eyebrow">DAY 3 · 1/20 (수)</p>
+<h2 class="title">주유패스로 본전 뽑기 🏯</h2>
+<div class="split">
+<div class="card sun">
+<p class="label">오사카 주유패스 1일권 (성인)</p>
+<p class="big">¥3,500</p>
+<ul class="bul">
+<li>지하철·버스 하루 무제한 (JR 제외)</li>
+<li>관광지 약 40곳 무료 입장</li>
+<li>이용일 새벽 3시부터 다음 날 새벽 2시 59분까지</li>
+</ul>
+<p class="small">무료 시설은 바뀔 수 있으니 공식 사이트에서 확인</p>
+</div>
+<div class="route anim">
+<div class="row"><p class="num">1</p><div class="row-body"><h3 class="row-title">🏯 오사카성 천수각</h3><p class="small">오전 · 일찍 시작해야 본전!</p></div></div>
+<div class="row"><p class="num">2</p><div class="row-body"><h3 class="row-title">🍢 신세카이</h3><p class="small">점심 · 츠텐카쿠 구경하고 쿠시카츠</p></div></div>
+<div class="row"><p class="num">3</p><div class="row-body"><h3 class="row-title">🌇 우메다 공중정원</h3><p class="small">해질녘 · 전망대에서 노을, 우메다 쇼핑</p></div></div>
+<div class="row"><p class="num">4</p><div class="row-body"><h3 class="row-title">🚤 톤보리 리버크루즈</h3><p class="small">밤 · 도톤보리 야경, 숙소까지 걸어서</p></div></div>
+</div>
+</div>
+<aside>주유패스는 1일권 3,500엔이고, 오사카성 천수각, 우메다 공중정원, 톤보리 리버크루즈 같은 곳에 무료로 들어갈 수 있어요. 가격과 포함 시설은 2026년 판매분 기준이라 출발 전에 공식 사이트에서 다시 확인할게요.</aside>
+</section>
+<section id="day4">
+<p class="eyebrow">DAY 4 · 1/21 (목)</p>
+<h2 class="title">안녕 오사카, 또 올게 👋</h2>
+<div class="steps anim">
+<div class="step"><p class="num">1</p><h3 class="step-title">🧳 체크아웃</h3><p class="step-txt">면세품은 꺼내기 쉬운 가방에 따로</p></div>
+<div class="step"><p class="num">2</p><h3 class="step-title">🎁 막판 쇼핑</h3><p class="step-txt">난바에서 551 호라이 만두, 남은 간식 쇼핑</p></div>
+<div class="step"><p class="num">3</p><h3 class="step-title">🚄 공항으로</h3><p class="step-txt">난카이 난바역 → 간사이공항</p></div>
+<div class="step"><p class="num">4</p><h3 class="step-title">🛃 세관 → 출국</h3><p class="step-txt">면세품 확인받고 체크인</p></div>
+</div>
+<p class="tip">⏰ 출발 [__:__] → 공항에는 3시간 전 도착 목표 (세관 확인 시간 포함)</p>
+<aside>마지막 날은 면세 세관 확인 때문에 예전보다 공항에 일찍 가는 게 좋아요. 면세품은 캐리어 깊숙이 넣지 말고 따로 챙겨 주세요.</aside>
+</section>
+<section id="food" class="alt">
+<p class="eyebrow">MUST EAT</p>
+<h2 class="title">꼭 먹을 오사카 맛집 리스트 🍴</h2>
+<div class="grid3 anim">
+<div class="card sun"><p class="emo">🐙</p><h3 class="card-title">타코야키</h3><p class="txt">도톤보리 길거리에서 겉바속촉</p></div>
+<div class="card"><p class="emo">🥞</p><h3 class="card-title">오코노미야키</h3><p class="txt">오사카식 철판 부침개</p></div>
+<div class="card sky"><p class="emo">🍢</p><h3 class="card-title">쿠시카츠</h3><p class="txt">신세카이 명물, 소스는 한 번만 찍기!</p></div>
+<div class="card"><p class="emo">🥟</p><h3 class="card-title">551 호라이</h3><p class="txt">난바 본점 부타망(고기만두)</p></div>
+<div class="card mint"><p class="emo">🍜</p><h3 class="card-title">라멘</h3><p class="txt">도톤보리 킨류 라멘, 이치란</p></div>
+<div class="card"><p class="emo">🧀</p><h3 class="card-title">리쿠로 오지상</h3><p class="txt">갓 구운 흔들흔들 치즈케이크</p></div>
+</div>
+<aside>대부분 숙소가 있는 난바, 도톤보리 근처에서 먹을 수 있어요. 쿠시카츠는 3일차 신세카이에서 먹으면 딱이에요.</aside>
+</section>
+<section id="checklist">
+<p class="eyebrow">CHECKLIST</p>
+<h2 class="title">출발 전 체크리스트 ✅</h2>
+<div class="grid3 anim">
+<div class="card sun">
+<p class="emo">📄</p>
+<h3 class="card-title">서류 &amp; 앱</h3>
+<ul class="bul"><li>여권 (유효기간 확인)</li><li>Visit Japan Web 등록 (입국 QR)</li><li>USJ 티켓 · 공식 앱</li><li>주유패스 구매</li></ul>
+</div>
+<div class="card sky">
+<p class="emo">💳</p>
+<h3 class="card-title">돈 &amp; 통신</h3>
+<ul class="bul"><li>엔화 현금 조금</li><li>해외결제 되는 트래블카드</li><li>eSIM 또는 포켓 와이파이</li><li>ICOCA 교통카드</li></ul>
+</div>
+<div class="card mint">
+<p class="emo">🧳</p>
+<h3 class="card-title">짐</h3>
+<ul class="bul"><li>두꺼운 외투 · 핫팩</li><li>돼지코 (일본은 11자 콘센트)</li><li>많이 걷는 날용 운동화</li><li>쇼핑할 빈 공간 · 에코백</li></ul>
+</div>
+</div>
+<aside>출발 일주일 전까지 서류와 앱 준비를 끝내 두면 마음이 편해요. Visit Japan Web은 미리 등록해서 QR 코드를 캡처해 두세요.</aside>
+</section>
+<section id="budget" class="alt">
+<p class="eyebrow">BUDGET</p>
+<h2 class="title">예산 정리 💰 (1인 기준)</h2>
+<table class="tbl">
+<tr><th>항목</th><th>예상 금액</th><th>메모</th></tr>
+<tr><td>✈️ 항공권 (왕복)</td><td>[₩______]</td><td>수하물 포함 여부 확인</td></tr>
+<tr><td>🏨 숙소 3박</td><td>[₩______]</td><td>소테츠 난바, 인원수로 나누기</td></tr>
+<tr><td>🎟️ USJ 스튜디오 패스</td><td>[¥______]</td><td>날짜별 가격 변동</td></tr>
+<tr><td>⚡ 익스프레스 패스 (선택)</td><td>[¥______]</td><td>살지 말지 같이 정하기</td></tr>
+<tr><td>🏯 오사카 주유패스 1일권</td><td>¥3,500</td><td>2026년 판매가 기준</td></tr>
+<tr><td>🚄 교통 (공항 왕복 + 시내)</td><td>[¥______]</td><td>난카이선, ICOCA 충전</td></tr>
+<tr><td>🍜 식비</td><td>[¥______]</td><td>하루 [¥____] × 4일</td></tr>
+<tr><td>🛍️ 쇼핑</td><td>[¥______]</td><td>각자 자유</td></tr>
+<tr class="total"><td>합계</td><td>[₩______]</td><td>환율은 출발 전 다시 확인</td></tr>
+</table>
+<aside>금액이 정해지지 않은 칸은 대괄호로 비워 뒀어요. 항공권과 숙소 금액이 나오면 채워서 합계를 다시 계산할게요.</aside>
+</section>
+<section id="closing" class="statement">
+<x-shape kind="ellipse" class="blob b1" style="background:#FF8F9C"></x-shape>
+<x-shape kind="ellipse" class="blob b2" style="background:#FFD45E"></x-shape>
+<p class="cover-emo">🎉</p>
+<h2 class="end-title">신나게 놀다 와요!</h2>
+<p class="end-sub">궁금한 점은 편하게 물어봐 주세요 🙋</p>
+<aside>발표는 여기까지예요. 빈칸으로 남은 항공 시간, 인원, 예산은 같이 정해서 채워 넣어요.</aside>
+</section>
+</div>
+<div id="notes"></div>
+<div id="hud">
+<button id="prev" aria-label="이전 슬라이드">◀</button>
+<span id="count">1 / 1</span>
+<button id="next" aria-label="다음 슬라이드">▶</button>
+<button id="notesBtn" title="발표자 노트 (N)">노트</button>
+<button id="fsBtn" title="전체 화면 (F)">전체화면</button>
+</div>
+<script>
+(function () {
+  var stage = document.getElementById('stage');
+  var slides = Array.prototype.slice.call(stage.querySelectorAll(':scope > section'));
+  var count = document.getElementById('count');
+  var notes = document.getElementById('notes');
+  var i = 0;
+
+  function fit() {
+    var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    stage.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
+  }
+
+  function show(n) {
+    i = Math.max(0, Math.min(slides.length - 1, n));
+    slides.forEach(function (el, k) { el.classList.toggle('active', k === i); });
+    count.textContent = (i + 1) + ' / ' + slides.length;
+    var aside = slides[i].querySelector('aside');
+    notes.textContent = aside ? aside.textContent : '';
+    history.replaceState(null, '', '#' + (i + 1));
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].indexOf(e.key) > -1) { e.preventDefault(); show(i + 1); }
+    else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].indexOf(e.key) > -1) { e.preventDefault(); show(i - 1); }
+    else if (e.key === 'Home') show(0);
+    else if (e.key === 'End') show(slides.length - 1);
+    else if (e.key === 'n' || e.key === 'N') document.body.classList.toggle('show-notes');
+    else if (e.key === 'f' || e.key === 'F') toggleFs();
+  });
+  stage.addEventListener('click', function (e) {
+    show(e.clientX < window.innerWidth / 3 ? i - 1 : i + 1);
+  });
+  document.getElementById('prev').onclick = function () { show(i - 1); };
+  document.getElementById('next').onclick = function () { show(i + 1); };
+  document.getElementById('notesBtn').onclick = function () { document.body.classList.toggle('show-notes'); };
+  function toggleFs() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    else document.documentElement.requestFullscreen();
+  }
+  document.getElementById('fsBtn').onclick = toggleFs;
+
+  window.addEventListener('resize', fit);
+  fit();
+  var start = parseInt(location.hash.slice(1), 10);
+  show(isNaN(start) ? 0 : start - 1);
+})();
+</script>
+</body>
+</html>
